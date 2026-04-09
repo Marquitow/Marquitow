@@ -28,3 +28,12 @@
 <p align="left">
   <img src="https://streak-stats.demolab.com?user=Marquitow&theme=default&hide_border=true&date_format=j%20M%5B%20Y%5D" />
 </p>
+
+---
+
+### 🔒 My repositories are private
+
+All my projects are currently private.  
+If you'd like to take a look at my work, feel free to reach out directly — I'll be happy to share access.
+
+📬 **[madramanyzm@gmail.com](mailto:madramanyzm@gmail.com)**
